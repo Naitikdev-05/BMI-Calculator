@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  background-color: aquamarine;
+}
+.bmiCalculator {
+  height: 50vh;
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 100px;
+  flex-direction: column;
+  gap: 20px;
+  font-weight: 800;
+}
+form {
+  font-size: 20px;
+  text-align: center;
+}
+form p {
+  margin: 20px;
+}
+input {
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: 2px solid black;
+  background-color: white;
+}
+button {
+  padding: 10px 20px 10px 20px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: 2px solid black;
+  cursor: pointer;
+  background-color: white;
+}
+.bmiGuide {
+  margin: 30px;
+}
+#results {
+  font-size: 30px;
+  margin: 20px;
+  color: blueviolet;
+}
